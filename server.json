@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-egypt-uhis-fhir",
+  "description": "Egypt UHIA/GAHAR HL7 FHIR R4 claim, 14-digit National ID, EDA GTIN & thoracic AI validator MCP",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-egypt-uhis-fhir",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbra.in/tools/egypt-uhis-fhir",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}

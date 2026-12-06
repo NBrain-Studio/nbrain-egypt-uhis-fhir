@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-egypt-uhis-fhir"
+version = "1.0.0"
+description = "Egypt Universal Health Insurance (UHIA/EHA), GAHAR Accreditation & 14-Digit Egyptian National ID HL7 FHIR R4 SDK & MCP Server"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}]
+dependencies = []
+
+[project.scripts]
+nbrain-egypt-uhis = "nbrain_egypt_uhis_fhir.cli:main"
+nbrain-egypt-uhis-mcp = "nbrain_egypt_uhis_fhir.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
